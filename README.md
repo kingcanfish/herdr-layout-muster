@@ -1,8 +1,8 @@
-# herdr-app-mods
+# Muster
 
 **English** | [简体中文](README.zh-CN.md)
 
-A set of customizations for the [Herdr](https://herdr.dev) desktop app: a sidebar that shows what every agent is doing, by title and by machine, with the same status icons everywhere.
+Muster is a layout for the [Herdr](https://herdr.dev) desktop app, with the mods, theme and keys it uses: a sidebar that shows what every agent is doing, by title and by machine, with the same status icons everywhere.
 
 It is for the herdr-core backed GUI, not the herdr TUI. This is not an official Herdr project.
 
@@ -21,14 +21,14 @@ It is for the herdr-core backed GUI, not the herdr TUI. This is not an official 
 ## Install
 
 ```sh
-git clone https://github.com/kingcanfish/herdr-app-mods.git
-cd herdr-app-mods
+git clone https://github.com/kingcanfish/herdr-layout-muster.git
+cd herdr-layout-muster
 ./install.sh               # mods, layout, theme, keys and the look settings
 ./install.sh --no-settings # same, but leave your settings.json alone
 ```
 
 - It installs into `~/.config/herdr-app`, or `$HERDR_APP_HOME` if set. Open Herdr once first so that folder exists.
-- It backs up everything it replaces to `backups/herdr-app-mods-<time>/` in that folder.
+- It backs up everything it replaces to `backups/herdr-layout-muster-<time>/` in that folder.
 - It switches the running app to the `muster` layout. To switch back to Herdr's own layout, choose `main` under Switch layout in the command palette.
 - The layout was called `my-main` before. If you installed it then, the old `layouts/my-main.json` stays in that folder; delete it once you are on `muster`.
 - The layout file sets `"theme": "ghostty"`, which overrides a theme picked earlier in Herdr's theme picker. If you pick another theme there later, that pick takes over again.

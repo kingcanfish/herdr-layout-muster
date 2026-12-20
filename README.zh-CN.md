@@ -1,8 +1,8 @@
-# herdr-app-mods
+# Muster
 
 [English](README.md) | **简体中文**
 
-给 [Herdr](https://herdr.dev) 桌面 app 做的一套定制：侧栏按会话标题、按机器显示每个 Agent 在干什么，各处的状态图标保持一致。
+Muster 是给 [Herdr](https://herdr.dev) 桌面 app 做的一套布局，带上它用到的 mod、主题和快捷键：侧栏按会话标题、按机器显示每个 Agent 在干什么，各处的状态图标保持一致。
 
 适用于后端是 herdr-core 的 GUI 版，不适用于 herdr TUI。这不是 Herdr 官方项目。
 
@@ -21,14 +21,14 @@
 ## 安装
 
 ```sh
-git clone https://github.com/kingcanfish/herdr-app-mods.git
-cd herdr-app-mods
+git clone https://github.com/kingcanfish/herdr-layout-muster.git
+cd herdr-layout-muster
 ./install.sh                # mod、布局、主题、快捷键和外观设置
 ./install.sh --no-settings  # 同上，但不改 settings.json
 ```
 
 - 安装到 `~/.config/herdr-app`，设了 `$HERDR_APP_HOME` 就装到那里。安装前请先打开一次 Herdr，确保这个文件夹已经存在。
-- 被覆盖的文件会先备份到这个文件夹的 `backups/herdr-app-mods-<时间>/` 里。
+- 被覆盖的文件会先备份到这个文件夹的 `backups/herdr-layout-muster-<时间>/` 里。
 - 安装完会自动切换到 `muster` 布局。想换回官方布局，在命令面板的 Switch layout 里选 `main`。
 - 这个布局以前叫 `my-main`。之前装过的话，旧的 `layouts/my-main.json` 还留在那个文件夹里，切到 `muster` 之后可以删掉。
 - 布局文件里写了 `"theme": "ghostty"`，会盖掉之前在 Herdr 主题选择器里选的主题。之后再在那里选别的主题，就以新选的为准。

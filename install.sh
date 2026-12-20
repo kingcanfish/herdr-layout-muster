@@ -4,7 +4,7 @@
 #   ./install.sh               copy mods, layout and theme, merge look settings, switch layout
 #   ./install.sh --no-settings leave settings.json alone (keep your fonts and theme)
 #
-# Anything it would overwrite is first copied to <home>/backups/herdr-app-mods-<time>/.
+# Anything it would overwrite is first copied to <home>/backups/herdr-layout-muster-<time>/.
 set -eu
 
 repo="$(cd "$(dirname "$0")" && pwd)"
@@ -23,7 +23,7 @@ if [ ! -d "$home" ]; then
   exit 1
 fi
 
-backup="$home/backups/herdr-app-mods-$(date +%Y%m%d-%H%M%S)"
+backup="$home/backups/herdr-layout-muster-$(date +%Y%m%d-%H%M%S)"
 save() {
   if [ -e "$home/$1" ]; then
     mkdir -p "$backup/$(dirname "$1")"
