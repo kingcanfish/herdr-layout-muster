@@ -29,7 +29,8 @@ cd herdr-app-mods
 
 - 安装到 `~/.config/herdr-app`，设了 `$HERDR_APP_HOME` 就装到那里。安装前请先打开一次 Herdr，确保这个文件夹已经存在。
 - 被覆盖的文件会先备份到这个文件夹的 `backups/herdr-app-mods-<时间>/` 里。
-- 安装完会自动切换到 `my-main` 布局。想换回官方布局，在命令面板的 Switch layout 里选 `main`。
+- 安装完会自动切换到 `muster` 布局。想换回官方布局，在命令面板的 Switch layout 里选 `main`。
+- 这个布局以前叫 `my-main`。之前装过的话，旧的 `layouts/my-main.json` 还留在那个文件夹里，切到 `muster` 之后可以删掉。
 - 布局文件里写了 `"theme": "ghostty"`，会盖掉之前在 Herdr 主题选择器里选的主题。之后再在那里选别的主题，就以新选的为准。
 - 没装 Maple Mono NF CN 的话，Herdr 会改用 JetBrains Mono。
 
@@ -126,7 +127,7 @@ Add machine 在命令面板里：`Cmd+P` 搜 "Add machine"。
 | `mods/picker-title/` | 搜索框的副本，能按 Agent 标题搜。 |
 | `mods/workspace-chrome-title/` | 侧栏顶部的副本。放大镜按钮打开 `picker-title`；Settings 是它旁边的齿轮，带有新版本可更新的小圆点（窄图标栏模式下在 » 上面）。 |
 | `mods/tabs-spin/`、`mods/pane-spin/` | 顶部标签栏和窗格标题栏的副本，用同一套状态图标和转圈。 |
-| `layouts/my-main.json` | 官方 `main` 布局的副本，使用上面这些 mod 和 `ghostty` 主题。 |
+| `layouts/muster.json` | 官方 `main` 布局的副本，使用上面这些 mod 和 `ghostty` 主题。 |
 | `themes/ghostty.json` | Ghostty 默认配色（背景 `#282c34` 和 16 个 ANSI 色），并固定了状态颜色：运行中蓝 `#7aa6da`、完成绿 `#b9ca4a`、需要你红 `#d54e53`。 |
 | `settings.example.json` | 合并进 `settings.json` 的外观设置：主题，终端字体 Maple Mono NF CN 13px，界面字体苹方（PingFang SC），字重 300（Herdr 渲染比 Ghostty 偏粗），开启编程连字。 |
 | `keys.example.json` | 上面的快捷键。 |

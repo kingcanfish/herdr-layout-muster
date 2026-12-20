@@ -36,13 +36,13 @@ Changes:
   - The sidebar search button opens `picker-title` instead of `picker`.
   - No footer: Settings is a gear in the header (in agents-title's rail
     footer when collapsed), and mod.json adds an Add machine entry to the
-    command palette. layouts/my-main.json drops the sidebar-footer block.
+    command palette. layouts/muster.json drops the sidebar-footer block.
 
 - mods/tabs-spin/main.js (from Herdr's `tabs` mod) and
   mods/pane-spin/main.js (from Herdr's `pane` mod)
   - The working spinner turns every 2000 ms instead of 900 ms.
 
-- layouts/my-main.json (from Herdr's `main` layout)
+- layouts/muster.json (from Herdr's `main` layout)
   - Uses the `agents-title`, `spaces-fold`, `workspace-chrome-title`,
     `tabs-spin` and `pane-spin` mods and the `ghostty` theme.
 

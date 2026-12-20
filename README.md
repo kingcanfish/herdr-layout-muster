@@ -29,7 +29,8 @@ cd herdr-app-mods
 
 - It installs into `~/.config/herdr-app`, or `$HERDR_APP_HOME` if set. Open Herdr once first so that folder exists.
 - It backs up everything it replaces to `backups/herdr-app-mods-<time>/` in that folder.
-- It switches the running app to the `my-main` layout. To switch back to Herdr's own layout, choose `main` under Switch layout in the command palette.
+- It switches the running app to the `muster` layout. To switch back to Herdr's own layout, choose `main` under Switch layout in the command palette.
+- The layout was called `my-main` before. If you installed it then, the old `layouts/my-main.json` stays in that folder; delete it once you are on `muster`.
 - The layout file sets `"theme": "ghostty"`, which overrides a theme picked earlier in Herdr's theme picker. If you pick another theme there later, that pick takes over again.
 - If Maple Mono NF CN isn't installed, Herdr falls back to JetBrains Mono.
 
@@ -126,7 +127,7 @@ Add machine is in the command palette: Cmd+P, "Add machine".
 | `mods/picker-title/` | Herdr's search picker, matching agent titles. |
 | `mods/workspace-chrome-title/` | Herdr's sidebar header. Its search button opens `picker-title`; Settings is a gear next to it, with the update-ready dot (on the rail it sits above »). |
 | `mods/tabs-spin/`, `mods/pane-spin/` | Herdr's tab strip and pane header, with the shared status icons and spinner. |
-| `layouts/my-main.json` | Herdr's `main` layout, using the mods above and the `ghostty` theme. |
+| `layouts/muster.json` | Herdr's `main` layout, using the mods above and the `ghostty` theme. |
 | `themes/ghostty.json` | Ghostty's default color scheme (background `#282c34`, its 16 ANSI colors), plus fixed status colors: working blue `#7aa6da`, done green `#b9ca4a`, needs-you red `#d54e53`. |
 | `settings.example.json` | Look settings merged into `settings.json`: theme, Maple Mono NF CN at 13 px for terminals, PingFang SC for the interface, light weight (300, since Herdr draws text heavier than Ghostty), programming ligatures on. |
 | `keys.example.json` | The key bindings above. |

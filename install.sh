@@ -41,8 +41,8 @@ for m in "$repo"/mods/*/; do
 done
 
 mkdir -p "$home/layouts" "$home/themes"
-save layouts/my-main.json
-cp "$repo/layouts/my-main.json" "$home/layouts/"
+save layouts/muster.json
+cp "$repo/layouts/muster.json" "$home/layouts/"
 save themes/ghostty.json
 cp "$repo/themes/ghostty.json" "$home/themes/"
 
@@ -76,8 +76,8 @@ app=""
 for p in "$HOME/Applications/Herdr.app" "/Applications/Herdr.app"; do
   [ -x "$p/Contents/MacOS/Herdr" ] && app="$p/Contents/MacOS/Herdr" && break
 done
-if [ -n "$app" ] && "$app" do layout.switch '{"name":"my-main"}' >/dev/null 2>&1; then
-  echo "Installed and switched Herdr to the my-main layout."
+if [ -n "$app" ] && "$app" do layout.switch '{"name":"muster"}' >/dev/null 2>&1; then
+  echo "Installed and switched Herdr to the muster layout."
 else
-  echo "Installed. In Herdr, switch to the my-main layout (command palette: Switch layout)."
+  echo "Installed. In Herdr, switch to the muster layout (command palette: Switch layout)."
 fi

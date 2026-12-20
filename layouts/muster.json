@@ -5,6 +5,7 @@
     "version": "0.1.18"
   },
   "type": "row",
+  "title": "Muster",
   "theme": "ghostty",
   "children": [
     {
