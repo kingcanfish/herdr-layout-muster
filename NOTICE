@@ -25,7 +25,8 @@ Changes:
     machine), with machine-next / machine-prev commands; the tabs to switch
     are drawn by agents-title. Publishes the machines and the
     open one to shared("machines.tabs"); opens the machine the agents list
-    asks for through shared("machines.open").
+    asks for through shared("machines.open"), and with `go` also shows the
+    space used last there.
 
 - mods/picker-title/main.js (from Herdr's `picker` mod)
   - Labels an unnamed tab by its lead agent's live title, using the same

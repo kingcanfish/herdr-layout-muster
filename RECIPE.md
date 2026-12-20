@@ -52,9 +52,9 @@ The two list frames and the open tab take the open machine's color: `#5b8def` fo
 **Machines.**
 
 - With only this computer known, there is no tab strip: the Agents list has its plain title and both lists show everything.
-- Clicking a tab shows that machine's spaces and agents in both lists. It does not change the active space.
+- Clicking a tab shows that machine's spaces and agents in both lists and goes to the space used last on that machine (its first one if none), so the terminals follow.
 - When the active space moves to another machine, the tab follows.
-- `spaces-fold.machine-prev` / `spaces-fold.machine-next` (Cmd+Shift+Left/Right) go to the machine before/after and to its last-used space.
+- `spaces-fold.machine-prev` / `spaces-fold.machine-next` (Cmd+Shift+Left/Right) do the same for the machine before/after.
 - `+` makes a space on the open machine.
 - A tab's tooltip gives the machine's state and its space count.
 

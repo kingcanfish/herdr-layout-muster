@@ -64,9 +64,9 @@ Once a machine other than this computer is known, machines become tabs: Local fi
 
 - Each tab has the machine's icon with its connection dot, and counts its agents that need you (`!`), are done (`✓`) or are working (`⣾`). The counts go under the name when they don't fit beside it.
 - The tooltip gives the machine's state and space count.
-- Clicking a tab shows that machine's spaces and agents. It doesn't change the active space.
+- Clicking a tab shows that machine's spaces and agents and goes to its last-used space, so the terminals follow.
 - The tab follows the active space when it moves to another machine.
-- Cmd+Shift+Left/Right goes to the machine before/after and its last-used space.
+- Cmd+Shift+Left/Right does the same for the machine before/after.
 - At the end of the strip, `+` makes a space on the open machine, then comes the sort button.
 
 ### Agents (`agents-title`)

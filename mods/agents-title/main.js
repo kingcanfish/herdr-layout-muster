@@ -522,7 +522,7 @@ export default class Agents extends View {
           .tooltip(`${x.tip ?? x.m ?? "This computer"}\n${x.spaces ?? 0} spaces, ${everyone.filter((a) => machineOf(a) === x.m).length} agents` + tally(x.m))
           .when(on, (el) => el.bg(hueOf(x) + "38").text_color(t.foreground).font_semibold())
           .when(!on, (el) => el.text_color(t.muted).hover((s) => s.bg(t.hover).text_color(t.foreground))
-            .on_click(() => setShared("machines.open", { m: x.m })))
+            .on_click(() => setShared("machines.open", { m: x.m, go: true }))) // agents-title: go: spaces-fold also shows the space used last there
           .child(tile)
           .when(!tall, (el) => el.child(name).children(c))
           .when(tall, (el) => el.child(v_flex().flex_1().min_w(0).gap(1).justify_center()

@@ -433,7 +433,7 @@ export default class Spaces extends View {
     this.publishTabs({ open, list: info.map(x => ({ m: x.m, connected: x.connected, spaces: x.mine.length, tip: describe(x) })) });
     const pick = (x) => (_e, cx) => {
       if (collapsed && x.login && x.m === open) { run("app.settings", { section: "machines" }); return; }
-      this.setTab(x.m);
+      this.goMachine(x.m); // spaces-fold: the terminals follow the machine, as with the keys
       cx.notify();
     };
 
@@ -517,7 +517,7 @@ export default class Spaces extends View {
     // Only a change counts: a value this copy just wrote may not read back until the next render.
     const asked = shared("machines.open");
     const seen = JSON.stringify(asked ?? null);
-    if (this.seenAsked !== undefined && seen !== this.seenAsked && asked && typeof asked === "object" && "m" in asked && names.includes(asked.m) && asked.m !== this.tab) this.setTab(asked.m);
+    if (this.seenAsked !== undefined && seen !== this.seenAsked && asked && typeof asked === "object" && "m" in asked && names.includes(asked.m) && asked.m !== this.tab) { if (asked.go) this.goMachine(asked.m); else this.setTab(asked.m); } // go: a click on a machine tab, which shows the space used last there too
     this.seenAsked = seen;
     if (this.tab === undefined || !names.includes(this.tab)) this.setTab(names.includes(this.followed) ? this.followed : null);
     return this.tab;
@@ -566,7 +566,12 @@ export default class Spaces extends View {
     const names = this.tabs;
     if (!names || names.length < 2) return;
     const i = Math.max(0, names.indexOf(this.tab ?? null));
-    const next = names[(i + dir + names.length) % names.length];
+    this.goMachine(names[(i + dir + names.length) % names.length]);
+  }
+
+  // spaces-fold: opens a machine's tab and goes to the space used last there (its first one if
+  // none), so the terminals follow the tab. For the keys above and a click on a machine tab.
+  goMachine(next) {
     this.setTab(next);
     const there = spaces().filter(s => (s.machine ?? null) === next);
     const id = there.find(s => s.id === this.lastSpace[next ?? ""])?.id ?? there[0]?.id;
